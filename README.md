@@ -1,0 +1,1 @@
+# Gaya-Bahasa-atau-Majas
